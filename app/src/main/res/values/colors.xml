@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light theme colors (matching website) -->
+    <color name="primary_light">#1A4870</color>
+    <color name="on_primary_light">#FFFFFF</color>
+    <color name="primary_container_light">#5B99C2</color>
+    <color name="on_primary_container_light">#10223F</color>
+    <color name="secondary_light">#2D6C9E</color>
+    <color name="on_secondary_light">#FFFFFF</color>
+    <color name="secondary_container_light">#F9DBBA</color>
+    <color name="on_secondary_container_light">#1F316F</color>
+    <color name="tertiary_light">#F9DBBA</color>
+    <color name="on_tertiary_light">#1F316F</color>
+    <color name="tertiary_container_light">#F6E6CF</color>
+    <color name="on_tertiary_container_light">#1F316F</color>
+    <color name="error_light">#BA1A1A</color>
+    <color name="on_error_light">#FFFFFF</color>
+    <color name="error_container_light">#FFDAD6</color>
+    <color name="on_error_container_light">#410002</color>
+    <color name="background_light">#F9DBBA</color>
+    <color name="on_background_light">#1F316F</color>
+    <color name="surface_light">#FFF7EC</color>
+    <color name="on_surface_light">#1F316F</color>
+    <color name="surface_variant_light">#F6E6CF</color>
+    <color name="on_surface_variant_light">#55617C</color>
+    <color name="outline_light">#E7D2B3</color>
+    <color name="outline_variant_light">#DDC6A6</color>
+    <color name="shadow_light">#1F1F316F</color>
+    <color name="scrim_light">#00000000</color>
+    <color name="inverse_surface_light">#101F56</color>
+    <color name="inverse_on_surface_light">#EEF3FF</color>
+    <color name="inverse_primary_light">#7692FF</color>
+
+    <!-- Dark theme colors (matching website) -->
+    <color name="primary_dark">#7692FF</color>
+    <color name="on_primary_dark">#091540</color>
+    <color name="primary_container_dark">#152A63</color>
+    <color name="on_primary_container_dark">#EEF3FF</color>
+    <color name="secondary_dark">#ABD2FA</color>
+    <color name="on_secondary_dark">#091540</color>
+    <color name="secondary_container_dark">#1B2CC1</color>
+    <color name="on_secondary_container_dark">#ABD2FA</color>
+    <color name="tertiary_dark">#ABD2FA</color>
+    <color name="on_tertiary_dark">#091540</color>
+    <color name="tertiary_container_dark">#0F2358</color>
+    <color name="on_tertiary_container_dark">#ABD2FA</color>
+    <color name="error_dark">#FFB4AB</color>
+    <color name="on_error_dark">#690005</color>
+    <color name="error_container_dark">#93000A</color>
+    <color name="on_error_container_dark">#FFDAD6</color>
+    <color name="background_dark">#091540</color>
+    <color name="on_background_dark">#EEF3FF</color>
+    <color name="surface_dark">#101F56</color>
+    <color name="on_surface_dark">#EEF3FF</color>
+    <color name="surface_variant_dark">#152A63</color>
+    <color name="on_surface_variant_dark">#A8BADE</color>
+    <color name="outline_dark">#33ABD2FA</color>
+    <color name="outline_variant_dark">#57ABD2FA</color>
+    <color name="shadow_dark">#6B000000</color>
+    <color name="scrim_dark">#00000000</color>
+    <color name="inverse_surface_dark">#FFF7EC</color>
+    <color name="inverse_on_surface_dark">#1F316F</color>
+    <color name="inverse_primary_dark">#1A4870</color>
+
+    <!-- Semantic colors -->
+    <color name="avatar_background">#1A4870</color>
+    <color name="avatar_text">#FFFFFF</color>
+    <color name="chip_background">#E6EFF7</color>
+    <color name="chip_text">#1A4870</color>
+    <color name="remix_chip_background">#EEF5FB</color>
+    <color name="remix_chip_text">#2D6C9E</color>
+    <color name="field_background">#FFFBF3</color>
+    <color name="field_border">#DDC6A6</color>
+    <color name="panel_background">#5B99C2</color>
+    <color name="panel_text">#10223F</color>
+    <color name="panel_border">rgba(13,28,61,.22)</color>
+    <color name="panel_chip">rgba(255,255,255,.38)</color>
+
+    <!-- Status colors -->
+    <color name="status_pending">#1A4870</color>
+    <color name="status_approved">#2E7D32</color>
+    <color name="status_rejected">#C62828</color>
+    <color name="status_published">#1565C0</color>
+
+    <!-- Common -->
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

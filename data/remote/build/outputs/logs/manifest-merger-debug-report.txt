@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from F:\Developing\agents\open code workspace\ava music app\data\remote\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17833183884140771148.xml:2:13-83
+INJECTED from F:\Developing\agents\open code workspace\ava music app\data\remote\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17833183884140771148.xml:2:13-83
+	package
+		INJECTED from F:\Developing\agents\open code workspace\ava music app\data\remote\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17833183884140771148.xml
+	xmlns:android
+		ADDED from F:\Developing\agents\open code workspace\ava music app\data\remote\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17833183884140771148.xml:2:23-81
+uses-sdk
+INJECTED from F:\Developing\agents\open code workspace\ava music app\data\remote\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17833183884140771148.xml reason: use-sdk injection requested
+INJECTED from F:\Developing\agents\open code workspace\ava music app\data\remote\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17833183884140771148.xml
+INJECTED from F:\Developing\agents\open code workspace\ava music app\data\remote\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17833183884140771148.xml
+	android:targetSdkVersion
+		INJECTED from F:\Developing\agents\open code workspace\ava music app\data\remote\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17833183884140771148.xml
+	android:minSdkVersion
+		INJECTED from F:\Developing\agents\open code workspace\ava music app\data\remote\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17833183884140771148.xml

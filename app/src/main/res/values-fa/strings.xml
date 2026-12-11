@@ -1,0 +1,238 @@
+<resources>
+    <string name="app_name">آوا موزیک</string>
+    <string name="app_name_en">AVA Music Archive</string>
+    
+    <!-- General -->
+    <string name="loading">در حال بارگذاری…</string>
+    <string name="error">خطا</string>
+    <string name="retry">تلاش مجدد</string>
+    <string name="cancel">انصراف</string>
+    <string name="ok">تأیید</string>
+    <string name="save">ذخیره</string>
+    <string name="delete">حذف</string>
+    <string name="edit">ویرایش</string>
+    <string name="share">اشتراک‌گذاری</string>
+    <string name="copy">کپی</string>
+    <string name="download">دانلود</string>
+    <string name="play">پخش</string>
+    <string name="pause">توقف</string>
+    <string name="next">بعدی</string>
+    <string name="previous">قبلی</string>
+    <string name="shuffle">تصادفی</string>
+    <string name="repeat">تکرار</string>
+    <string name="like">پسندیدن</string>
+    <string name="unlike">حذف پسند</string>
+    <string name="follow">دنبال کردن</string>
+    <string name="unfollow">لغو دنبال کردن</string>
+    <string name="search">جستجو</string>
+    <string name="search_hint">نام خواننده یا آهنگ را جستجو کنید…</string>
+    <string name="no_results">نتیجه‌ای یافت نشد</string>
+    <string name="empty_state">موردی یافت نشد</string>
+    <string name="connection_error">خطای اتصال</string>
+    <string name="try_again">مجدداً تلاش کنید</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">خانه</string>
+    <string name="nav_explore">کاوش</string>
+    <string name="nav_library">کتابخانه</string>
+    <string name="nav_profile">پروفایل</string>
+    
+    <!-- Home -->
+    <string name="latest_releases">تازه‌ترین انتشارها</string>
+    <string name="popular_songs">پربازدیدترین‌ها</string>
+    <string name="featured_songs">آهنگ‌های ویژه</string>
+    <string name="featured_artists">هنرمندان ویژه</string>
+    <string name="new_albums">آلبوم‌های جدید</string>
+    <string name="featured_playlists">پلی‌لیست‌های ویژه</string>
+    <string name="categories">دسته‌بندی‌ها</string>
+    <string name="artists">هنرمندان</string>
+    <string name="view_all">مشاهده همه</string>
+    
+    <!-- Player -->
+    <string name="now_playing">در حال پخش</string>
+    <string name="queue">صف پخش</string>
+    <string name="history">تاریخچه</string>
+    <string name="sleep_timer">زمان‌بندی خواب</string>
+    <string name="equalizer">اکولایزر</string>
+    <string name="playback_speed">سرعت پخش</string>
+    
+    <!-- Song Detail -->
+    <string name="lyrics">متن ترانه</string>
+    <string name="related_songs">آهنگ‌های مرتبط</string>
+    <string name="comments">دیدگاه‌ها</string>
+    <string name="add_comment">افزودن دیدگاه</string>
+    <string name="download_quality">کیفیت دانلود</string>
+    <string name="quality_320">۳۲۰ کیلوبیت</string>
+    <string name="quality_128">۱۲۸ کیلوبیت</string>
+    <string name="quality_preview">پیش‌نمایش</string>
+    <string name="quality_instrumental">بی‌کلام</string>
+    <string name="share_song">اشتراک‌گذاری آهنگ</string>
+    <string name="copy_link">کپی لینک</string>
+    <string name="report">گزارش</string>
+    
+    <!-- Artist -->
+    <string name="artist_songs">آهنگ‌های هنرمند</string>
+    <string name="artist_albums">آلبوم‌های هنرمند</string>
+    <string name="similar_artists">هنرمندان مشابه</string>
+    <string name="follow_artist">دنبال کردن هنرمند</string>
+    <string name="artist_bio">بیوگرافی</string>
+    <string name="verified_artist">هنرمند تأیید شده</string>
+    
+    <!-- Album -->
+    <string name="album_tracks">قطعات آلبوم</string>
+    <string name="total_duration">مدت کل</string>
+    <string name="track_count">تعداد قطعات</string>
+    <string name="release_date">تاریخ انتشار</string>
+    <string name="record_label">ناشر</string>
+    <string name="album_type">نوع آلبوم</string>
+    
+    <!-- Playlist -->
+    <string name="create_playlist">ساخت پلی‌لیست</string>
+    <string name="edit_playlist">ویرایش پلی‌لیست</string>
+    <string name="delete_playlist">حذف پلی‌لیست</string>
+    <string name="add_to_playlist">افزودن به پلی‌لیست</string>
+    <string name="playlist_name">نام پلی‌لیست</string>
+    <string name="playlist_description">توضیحات پلی‌لیست</string>
+    <string name="playlist_cover">کاور پلی‌لیست</string>
+    <string name="public_playlist">پلی‌لیست عمومی</string>
+    <string name="private_playlist">پلی‌لیست خصوصی</string>
+    
+    <!-- Category -->
+    <string name="genres">سبک‌های موسیقی</string>
+    <string name="moods">حال‌وهوا</string>
+    <string name="languages">زبان‌ها</string>
+    <string name="subcategories">زیرمجموعه‌ها</string>
+    
+    <!-- Search -->
+    <string name="recent_searches">جستجوهای اخیر</string>
+    <string name="clear_history">پاک کردن تاریخچه</string>
+    <string name="suggestions">پیشنهادها</string>
+    <string name="search_results">نتایج جستجو برای «%s»</string>
+    <string name="search_songs">آهنگ‌ها</string>
+    <string name="search_artists">هنرمندان</string>
+    <string name="search_albums">آلبوم‌ها</string>
+    <string name="search_playlists">پلی‌لیست‌ها</string>
+    <string name="search_categories">دسته‌بندی‌ها</string>
+    
+    <!-- Profile -->
+    <string name="my_profile">پروفایل من</string>
+    <string name="favorites">آهنگ‌های پسندیده</string>
+    <string name="play_history">تاریخچه پخش</string>
+    <string name="followed_artists">هنرمندان دنبال‌شده</string>
+    <string name="edit_profile">ویرایش پروفایل</string>
+    <string name="change_avatar">تغییر عکس پروفایل</string>
+    <string name="change_password">تغییر رمز عبور</string>
+    <string name="notifications">اعلان‌ها</string>
+    <string name="privacy">حریم خصوصی</string>
+    <string name="logout">خروج از حساب</string>
+    
+    <!-- Auth -->
+    <string name="login">ورود</string>
+    <string name="register">ثبت‌نام</string>
+    <string name="username">نام کاربری</string>
+    <string name="email">ایمیل</string>
+    <string name="password">رمز عبور</string>
+    <string name="confirm_password">تکرار رمز عبور</string>
+    <string name="first_name">نام</string>
+    <string name="last_name">نام خانوادگی</string>
+    <string name="remember_me">مرا به یاد بسپار</string>
+    <string name="forgot_password">فراموشی رمز عبور؟</string>
+    <string name="dont_have_account">حساب کاربری ندارید؟ </string>
+    <string name="already_have_account">قبلاً ثبت‌نام کرده‌اید؟ </string>
+    <string name="register_now">ثبت‌نام</string>
+    <string name="login_now">ورود</string>
+    <string name="reset_password">بازیابی رمز عبور</string>
+    <string name="reset_password_sent">لینک بازیابی ارسال شد</string>
+    <string name="terms_acceptance">قوانین و شرایط را می‌پذیرم</string>
+    <string name="privacy_policy">حریم خصوصی</string>
+    <string name="terms_of_service">شرایط استفاده</string>
+    
+    <!-- Settings -->
+    <string name="settings">تنظیمات</string>
+    <string name="appearance">نمایش</string>
+    <string name="theme">تم</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تیره</string>
+    <string name="theme_system">سیستم</string>
+    <string name="language">زبان</string>
+    <string name="download_quality_setting">کیفیت دانلود پیش‌فرض</string>
+    <string name="auto_play">پخش خودکار</string>
+    <string name="shuffle_play">پخش تصادفی</string>
+    <string name="repeat_mode">حالت تکرار</string>
+    <string name="repeat_off">غیرفعال</string>
+    <string name="repeat_all">همه</string>
+    <string name="repeat_one">یک آهنگ</string>
+    <string name="notifications_settings">اعلان‌ها</string>
+    <string name="storage">حافظه</string>
+    <string name="clear_cache">پاک کردن کش</string>
+    <string name="cache_cleared">کش پاک شد</string>
+    <string name="about">درباره برنامه</string>
+    <string name="version">نسخه</string>
+    <string name="terms_of_use">شرایط استفاده</string>
+    <string name="privacy_policy">سیاست حریم خصوصی</string>
+    <string name="contact_us">تماس با ما</string>
+    <string name="rate_app">امتیاز به برنامه</string>
+    <string name="share_app">اشتراک‌گذاری برنامه</string>
+    
+    <!-- Submissions -->
+    <string name="submit_music">ارسال اثر</string>
+    <string name="submission_title">عنوان اثر</string>
+    <string name="submission_artist">نام هنرمند</string>
+    <string name="submission_featured_artists">هنرمندان همراه</string>
+    <string name="submission_genre">سبک/ژانر</string>
+    <string name="submission_lyrics">متن ترانه</string>
+    <string name="submission_description">توضیحات</string>
+    <string name="submission_contact_name">نام تماس</string>
+    <string name="submission_contact_email">ایمیل تماس</string>
+    <string name="submission_contact_phone">تلفن تماس</string>
+    <string name="submission_demo_url">لینک دمو/فایل</string>
+    <string name="submission_rights_holder">صاحب حقوق</string>
+    <string name="submission_license_status">وضعیت مجوز</string>
+    <string name="submission_license_reference">شماره مجوز</string>
+    <string name="submission_is_original">اثر اصیل است</string>
+    <string name="submission_terms">قوانین انتشار</string>
+    <string name="submission_submit">ارسال اثر</string>
+    <string name="submission_success">اثر با موفقیت ارسال شد</string>
+    <string name="submission_token">کد پیگیری</string>
+    <string name="submission_status">وضعیت ارسال</string>
+    <string name="submission_pending">در انتظار بررسی</string>
+    <string name="submission_reviewing">در حال بررسی</string>
+    <string name="submission_approved">تأیید شده</string>
+    <string name="submission_rejected">رد شده</string>
+    <string name="submission_published">منتشر شده</string>
+    <string name="submission_review_notes">یادداشت بررسی</string>
+    
+    <!-- Errors -->
+    <string name="error_network">اتصال اینترنت برقرار نیست</string>
+    <string name="error_server">خطای سرور</string>
+    <string name="error_unauthorized">نشست منقضی شده، مجدداً وارد شوید</string>
+    <string name="error_forbidden">دسترسی مجاز نیست</string>
+    <string name="error_not_found">یافت نشد</string>
+    <string name="error_validation">ورودی نامعتبر</string>
+    <string name="error_unknown">خطای ناشناخته</string>
+    
+    <!-- Permissions -->
+    <string name="permission_storage_title">دسترسی به حافظه</string>
+    <string name="permission_storage_message">برای دانلود آهنگ‌ها نیاز به دسترسی به حافظه دارید</string>
+    <string name="permission_notification_title">دسترسی به اعلان‌ها</string>
+    <string name="permission_notification_message">برای نمایش کنترل‌های پخش در اعلان‌ها</string>
+    <string name="permission_media_title">دسترسی به رسانه</string>
+    <string name="permission_media_message">برای خواندن فایل‌های صوتی</string>
+    
+    <!-- Time formats -->
+    <string name="just_now">همین الان</string>
+    <string name="minutes_ago">%d دقیقه پیش</string>
+    <string name="hours_ago">%d ساعت پیش</string>
+    <string name="days_ago">%d روز پیش</string>
+    <string name="weeks_ago">%d هفته پیش</string>
+    <string name="months_ago">%d ماه پیش</string>
+    <string name="years_ago">%d سال پیش</string>
+    
+    <!-- Format -->
+    <string name="duration_format">%d:%02d</string>
+    <string name="duration_format_long">%d:%02d:%02d</string>
+    <string name="file_size_bytes">%d بایت</string>
+    <string name="file_size_kb">%d کیلوبایت</string>
+    <string name="file_size_mb">%.1f مگابایت</string>
+    <string name="file_size_gb">%.1f گیگابایت</string>
+</resources>
