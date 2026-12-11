@@ -1,14 +1,8 @@
 buildscript {
     repositories {
-        google()
-        mavenCentral()
-        gradlePluginPortal()
-    }
-    dependencies {
-        classpath("com.google.dagger:hilt-android-gradle-plugin:2.52")
-        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.24")
-        classpath("org.jetbrains.kotlin:kotlin-serialization:1.9.24")
-        classpath("com.android.tools.build:gradle:8.5.0")
+        maven {
+            url = uri("https://maven.myket.ir")
+        }
     }
 }
 
@@ -21,10 +15,6 @@ plugins {
     id("com.google.dagger.hilt.android") version "2.52" apply false
 }
 
-allprojects {
-    group = "ir.avamusic"
-    version = "1.0.0"
-}
 
 // Version constants accessible to subprojects
 extra["composeCompilerVersion"] = "1.5.14"

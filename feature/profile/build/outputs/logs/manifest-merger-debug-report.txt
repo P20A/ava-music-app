@@ -1,16 +1,16 @@
 -- Merging decision tree log ---
 manifest
-ADDED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest18126487030888893263.xml:2:13-83
-INJECTED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest18126487030888893263.xml:2:13-83
+ADDED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest6008303146347620501.xml:2:13-83
+INJECTED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest6008303146347620501.xml:2:13-83
 	package
-		INJECTED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest18126487030888893263.xml
+		INJECTED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest6008303146347620501.xml
 	xmlns:android
-		ADDED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest18126487030888893263.xml:2:23-81
+		ADDED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest6008303146347620501.xml:2:23-81
 uses-sdk
-INJECTED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest18126487030888893263.xml reason: use-sdk injection requested
-INJECTED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest18126487030888893263.xml
-INJECTED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest18126487030888893263.xml
+INJECTED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest6008303146347620501.xml reason: use-sdk injection requested
+INJECTED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest6008303146347620501.xml
+INJECTED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest6008303146347620501.xml
 	android:targetSdkVersion
-		INJECTED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest18126487030888893263.xml
+		INJECTED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest6008303146347620501.xml
 	android:minSdkVersion
-		INJECTED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest18126487030888893263.xml
+		INJECTED from F:\Developing\agents\open code workspace\ava music app\feature\profile\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest6008303146347620501.xml
